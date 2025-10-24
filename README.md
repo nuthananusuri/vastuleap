@@ -1,2 +1,3 @@
-# VastuLeap - AI-Powered Vastu Design Generator (Prototype)
-Step 1: Basic Streamlit UI skeleton.
+# VastuLeap - AI-Powered Vastu Design Generator
+
+Step 1: Project skeleton.
