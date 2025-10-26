@@ -1,0 +1,30 @@
+cat > styles.css <<'CSS'
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f1720;
+  color: white;
+}
+
+.page {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 300px;
+  background-color: #111c25;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preview {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+CSS
